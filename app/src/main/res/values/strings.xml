@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Voyage</string>
+    <string name="tab_timeline">Timeline</string>
+    <string name="tab_expenses">Expenses</string>
+    <string name="tab_scanner">AI Scanner</string>
+    <string name="tab_settings">Settings</string>
+</resources>

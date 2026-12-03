@@ -1,0 +1,6 @@
+{
+  "name": "Voyage",
+  "description": "Chronological itinerary organizer and offline receipt manager powered by Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
