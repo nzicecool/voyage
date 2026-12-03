@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voyage — AI Travel Itinerary &amp; Expense Organizer</title>
+  <meta name="description" content="Voyage is a Kotlin and Jetpack Compose Android app for organizing flights, trains, buses, taxis, hotel stays, foreign currency expenses, and business travel claims powered by Gemini AI." />
+  <link rel="icon" type="image/svg+xml" href="assets/voyage-icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/voyage-icon.svg" alt="Voyage logo" />
+        <span>Voyage</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#business-archive">Business &amp; Archive</a>
+        <a href="#publish">Publish &amp; Setup</a>
+      </nav>
+      <a class="btn btn-primary" href="#screenshots">View App Screens</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Android • Jetpack Compose • Gemini AI</span>
+          <h1>Every flight, stay, and receipt organized in one place.</h1>
+          <p>
+            Voyage turns boarding passes, train tickets, bus/taxi bookings, hotel confirmations,
+            and foreign currency receipts into a chronological itinerary and claim-ready expense tracker—stored locally offline with Room.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#screenshots">Explore Screenshots</a>
+            <a class="btn btn-outline" href="#publish">GitHub Pages &amp; Build Guide</a>
+          </div>
+          <div class="tech-pills">
+            <span class="pill">Kotlin + Material 3</span>
+            <span class="pill">Firebase AI Logic</span>
+            <span class="pill">Room Offline DB</span>
+            <span class="pill">50+ Currencies</span>
+            <span class="pill">Claim Bundle Export</span>
+          </div>
+        </div>
+        <div class="hero-device">
+          <div class="phone-frame">
+            <img src="screenshots/01_timeline_upcoming.png" alt="Voyage Upcoming Timeline screen showing flight and hotel check-in details" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Core Capabilities</span>
+          <h2>Built for both personal journeys and business travel</h2>
+          <p>From automated multimodal ticket parsing to verified business expense claims and complete trip archives.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">&#9992;</div>
+            <h3>Multi-Modal Timeline &amp; Hotels</h3>
+            <p>
+              Extracts and displays actual departure/arrival times for Flights, Trains, Buses, and Taxis, plus explicit Check-in and Check-out dates for Hotels.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon green">&#10003;</div>
+            <h3>Upcoming Plan vs. History</h3>
+            <p>
+              Tick off completed journeys or mark hotels Checked Out to move them cleanly out of your Upcoming plan into History while keeping all booking records.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon teal">&#9733;</div>
+            <h3>AI Document &amp; Receipt Scanner</h3>
+            <p>
+              Scan photos, PDFs, or pasted confirmation emails with Gemini via Firebase AI Logic. Automatically captures receipt provider, total, currency, and recommended reason.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">&#8644;</div>
+            <h3>Automatic Currency Conversion</h3>
+            <p>
+              Converts foreign expenses across 50+ currencies (JPY, EUR, GBP, LKR, SGD, AUD, and more) into your chosen local currency with live previews and multi-currency subtotals.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon teal">&#128188;</div>
+            <h3>Business Trips &amp; Claim Summaries</h3>
+            <p>
+              Tag trips as Personal or Business with a Company Code, enforce mandatory receipts for work expenses, and share verified claim bundles with attached receipts.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon green">&#128230;</div>
+            <h3>Complete Trip Archiving</h3>
+            <p>
+              Archive finished trips without losing anything—itineraries, stays, expenses, receipts, and reference PDFs stay preserved for offline viewing, exporting, or restoring.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section id="screenshots" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">App Tour</span>
+          <h2>Captured directly from Voyage Compose UI</h2>
+          <p>Click any screenshot to inspect full resolution.</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <figure class="shot-card">
+            <div class="shot-thumb" data-full="screenshots/01_timeline_upcoming.png" data-caption="Upcoming Itinerary & Hotel Check-in/Check-out Cards">
+              <img src="screenshots/01_timeline_upcoming.png" alt="Voyage Timeline screen with flight and hotel cards" />
+            </div>
+            <figcaption class="shot-meta">
+              <h3>Timeline &amp; History</h3>
+              <p>Upcoming vs. History tabs, transport filters, actual dates, saved PDFs, and one-tap completion.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <div class="shot-thumb" data-full="screenshots/02_expenses_dashboard.png" data-caption="Expenses Dashboard with Local Currency Conversion">
+              <img src="screenshots/02_expenses_dashboard.png" alt="Voyage Expenses Dashboard with currency conversion" />
+            </div>
+            <figcaption class="shot-meta">
+              <h3>Expenses &amp; FX</h3>
+              <p>Automatic conversion to your local currency alongside original receipt totals and work/personal split.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <div class="shot-thumb" data-full="screenshots/03_ai_scanner.png" data-caption="Gemini AI Document & Receipt Scanner">
+              <img src="screenshots/03_ai_scanner.png" alt="Voyage AI Document and Receipt Scanner screen" />
+            </div>
+            <figcaption class="shot-meta">
+              <h3>AI Scanner</h3>
+              <p>Camera, PDF/image upload, optional offline document retention, presets, and retry redo queue.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <div class="shot-thumb" data-full="screenshots/04_claim_summary.png" data-caption="Business Expense & Claim Summary Export">
+              <img src="screenshots/04_claim_summary.png" alt="Voyage Business Expense and Claim Summary dialog" />
+            </div>
+            <figcaption class="shot-meta">
+              <h3>Claim Summary</h3>
+              <p>Company code tracking, receipt verification badges, and one-tap copy or multi-file claim export.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Publishing -->
+    <section id="business-archive" class="section">
+      <div class="container two-col">
+        <div class="info-panel">
+          <span class="section-label">Architecture</span>
+          <h3>Android Tech Stack</h3>
+          <ul class="info-list">
+            <li><strong>UI:</strong> Jetpack Compose &amp; Material Design 3 with Edge-to-Edge layouts and Window Size Class adaptation.</li>
+            <li><strong>AI Parsing:</strong> Firebase AI Logic (<code>Firebase.ai</code>) secured with Firebase App Check (Play Integrity &amp; Debug tokens).</li>
+            <li><strong>Persistence:</strong> Room SQLite database (v5) with deterministic schema migrations preserving trips, bookings, and documents.</li>
+            <li><strong>File Reference &amp; Sharing:</strong> Zero-permission Photo Picker &amp; FileProvider attachments for receipts, tickets, and claim bundles.</li>
+            <li><strong>Testing:</strong> JUnit 4 unit tests, Robolectric JVM tests, and Roborazzi visual screenshot verification.</li>
+          </ul>
+        </div>
+
+        <div id="publish" class="info-panel">
+          <span class="section-label">Publishing Guide</span>
+          <h3>Publish on GitHub Pages</h3>
+          <ul class="info-list">
+            <li>Push this repository (including <code>README.md</code> and <code>docs/</code>) to GitHub.</li>
+            <li>Open <strong>Repository Settings &rarr; Pages</strong>.</li>
+            <li>Under <strong>Build and deployment</strong>, select <strong>Deploy from a branch</strong>.</li>
+            <li>Choose branch <strong><code>main</code></strong> and folder <strong><code>/docs</code></strong>, then click <strong>Save</strong>.</li>
+          </ul>
+          <pre class="code-block"># Refresh UI screenshots into docs/screenshots/
+gradle :app:recordRoborazziDebug --tests "com.example.VoyageScreenshotsTest"
+
+# Run unit &amp; Robolectric verification
+gradle :app:testDebugUnitTest</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Voyage Travel Organizer &bull; Built with Kotlin, Jetpack Compose, Room &amp; Firebase AI Logic.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
+    <div class="lightbox-content">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close Preview">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxCaption = document.getElementById("lightbox-caption");
+      const closeBtn = document.getElementById("lightbox-close");
+
+      document.querySelectorAll(".shot-thumb").forEach(function (thumb) {
+        thumb.addEventListener("click", function () {
+          const src = thumb.getAttribute("data-full");
+          const caption = thumb.getAttribute("data-caption") || "";
+          lightboxImg.src = src;
+          lightboxImg.alt = caption;
+          lightboxCaption.textContent = caption;
+          lightbox.classList.add("open");
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+        lightboxImg.src = "";
+      }
+
+      closeBtn.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) {
+          closeLightbox();
+        }
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && lightbox.classList.contains("open")) {
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
